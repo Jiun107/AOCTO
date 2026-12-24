@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+!active_learning/verticalm.pt
+!active_learning/inclinedm.pt
+outputs/
+.cupy_cache/
+.vscode/
+.idea/
