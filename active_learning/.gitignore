@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.csv
+*.pt
+!/verticalm.pt
+!/inclinedm.pt
+*.pth
+outputs_active/
+.venv/
+.idea/
+.vscode/
