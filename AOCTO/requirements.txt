@@ -1,0 +1,4 @@
+numpy
+torch
+cupy-cuda12x
+scipy
